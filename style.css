@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #08705b 0%, #030b4a 100%);
     min-height: 100vh;
     padding: 20px;
     color: #333;
@@ -24,7 +24,7 @@ body {
 
 /* Header */
 header {
-    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    background: linear-gradient(135deg, #073b69 0%, #023a3d 100%);
     color: white;
     text-align: center;
     padding: 30px 20px;
@@ -51,7 +51,7 @@ header h1 {
     font-size: 1.4rem;
     margin-bottom: 20px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #3498db;
+    border-bottom: 2px solid #0b6353;
     font-weight: 500;
 }
 
@@ -80,7 +80,7 @@ header h1 {
 
 .input-group input:focus {
     outline: none;
-    border-color: #3498db;
+    border-color: #038766;
     background: #ffffff;
     transform: translateY(-1px);
     box-shadow: 0 4px 12px rgba(52, 152, 219, 0.15);
@@ -107,7 +107,7 @@ header h1 {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    background: linear-gradient(135deg, #094982 0%, #00f2fe 100%);
     color: white;
 }
 
@@ -117,13 +117,13 @@ header h1 {
 }
 
 .btn-secondary {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #667eea 0%, #4b55a2 100%);
     color: white;
 }
 
 .btn-secondary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 8px 25px rgba(6, 19, 76, 0.3);
 }
 
 .btn-primary:active, .btn-secondary:active {
