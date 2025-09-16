@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incentive Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Incentive Calculator</h1>
+        </header>
+
+        <!-- Collections Input Section -->
+        <section class="card collections-section">
+            <h2>Enter Collections</h2>
+            <div class="input-group">
+                <label for="collection-60-90">60-90 days:</label>
+                <input type="number" id="collection-60-90" placeholder="Enter amount" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="collection-90-120">90-120 days:</label>
+                <input type="number" id="collection-90-120" placeholder="Enter amount" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="collection-120-180">120-180 days:</label>
+                <input type="number" id="collection-120-180" placeholder="Enter amount" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="collection-180-360">180-360 days:</label>
+                <input type="number" id="collection-180-360" placeholder="Enter amount" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="collection-360-plus">360+ days:</label>
+                <input type="number" id="collection-360-plus" placeholder="Enter amount" min="0" step="0.01">
+            </div>
+            <button id="calculate-btn" class="btn-primary">Calculate Incentives</button>
+        </section>
+
+        <!-- Incentive Breakdown Display Section -->
+        <section class="card breakdown-section">
+            <h2>Incentive Breakdown</h2>
+            <div class="breakdown-item">
+                <span class="breakdown-label">60-90 days:</span>
+                <span id="incentive-60-90" class="breakdown-value">₹0.00</span>
+            </div>
+            <div class="breakdown-item">
+                <span class="breakdown-label">90-120 days:</span>
+                <span id="incentive-90-120" class="breakdown-value">₹0.00</span>
+            </div>
+            <div class="breakdown-item">
+                <span class="breakdown-label">120-180 days:</span>
+                <span id="incentive-120-180" class="breakdown-value">₹0.00</span>
+            </div>
+            <div class="breakdown-item">
+                <span class="breakdown-label">180-360 days:</span>
+                <span id="incentive-180-360" class="breakdown-value">₹0.00</span>
+            </div>
+            <div class="breakdown-item">
+                <span class="breakdown-label">360+ days:</span>
+                <span id="incentive-360-plus" class="breakdown-value">₹0.00</span>
+            </div>
+            <div class="breakdown-item total">
+                <span class="breakdown-label">Total Incentive:</span>
+                <span id="total-incentive" class="breakdown-value">₹0.00</span>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section class="card settings-section">
+            <h2>Settings: Update Incentive Rates (%)</h2>
+            <div class="input-group">
+                <label for="rate-60-90">60-90 days (%):</label>
+                <input type="number" id="rate-60-90" placeholder="Enter rate" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="rate-90-120">90-120 days (%):</label>
+                <input type="number" id="rate-90-120" placeholder="Enter rate" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="rate-120-180">120-180 days (%):</label>
+                <input type="number" id="rate-120-180" placeholder="Enter rate" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="rate-180-360">180-360 days (%):</label>
+                <input type="number" id="rate-180-360" placeholder="Enter rate" min="0" step="0.01">
+            </div>
+            <div class="input-group">
+                <label for="rate-360-plus">360+ days (%):</label>
+                <input type="number" id="rate-360-plus" placeholder="Enter rate" min="0" step="0.01">
+            </div>
+            <button id="save-settings-btn" class="btn-secondary">Save Settings</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
